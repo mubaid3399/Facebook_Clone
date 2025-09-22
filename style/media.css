@@ -1,0 +1,83 @@
+@media (min-width: 992px) and (max-width: 1199px) {
+    .primary-para{
+        padding-right: 0px;
+    }
+    .main-section{
+        padding: 100px;
+    }
+    .icon-box{
+        display: none !important;
+    }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    .primary-para{
+        padding-right: 0px;
+    }
+    .main-section{
+        padding: 80px;
+    }
+    .icon-box{
+        display: none !important;
+    }
+}
+@media (min-width: 576px) and (max-width: 767px) {
+    .primary-para{
+        padding-right: 0px;
+    }
+    .main-section{
+        padding: 50px;
+    }
+    .icon-box{
+        display: none !important;
+    }
+}
+@media (max-width: 575px) {
+    .primary-para{
+        padding-right: 0px;
+    }
+    .main-section{
+        padding: 0px;
+    }
+    .icon-box{
+        display: none !important;
+    }
+    .shere{
+        display: none;
+    }
+}
+
+
+
+
+ /* Responsive adjustments */
+ @media (max-width: 576px) {
+    .age-section.row.gx-1.gy-2 > [class^="col-"] {
+      width: 100%;
+      max-width: 100%;
+      flex: 0 0 100%;
+      margin-bottom: 8px;
+    }
+    
+    .age-section.row.gx-1.gy-2 > [class^="col-"]:last-child {
+      margin-bottom: 0;
+    }
+    
+    .radio.col-12 {
+      margin-top: 8px;
+    }
+    
+    .form-control, .form-select {
+      padding: 10px 12px;
+    }
+  }
+  
+  /* General improvements */
+  .form-control, .form-select {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+  }
+  
+  .btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+  }

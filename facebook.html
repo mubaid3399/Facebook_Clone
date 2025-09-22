@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- _____________________________________fav-icon____________________________________ -->
+
+    <link
+      rel="icon"
+      href="/images/fav-icon/face-book.png"
+      type="image/x-icon"
+    />
+
+    <!-- _____________________________________fav-icon____________________________________ -->
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ###############################-----bootstrap--start------######################################### -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <!-- ###############################-----bootstrap---end---######################################### -->
+
+    <!-- ###############################-----Font-awosome--start------######################################### -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- ###############################-----Font-awosome--end------######################################### -->
+    
+     <!-- ###############################-----syle--files--start----######################################### -->
+
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/media.css">
+
+      <!-- ###############################-----syle--files--start----######################################### -->
+
+      <!-- ##########################-----------------Google-fonts--------######################################## -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+    <title>facebook</title>
+  </head>
+  <body class="bg-light">
+
+    <!-- ----- facebook upper start ------->
+
+    <section class="container-fluid upper-section bg-white shadow fixed-top" style="min-height: 56px; z-index: 5;">
+            <div class="row justify-content-evenly my-2">
+                <div class="col d-flex align-items-center">
+                    <div class="logo">
+                      <a href="/facebook.html"><i class="fa-brands fa-facebook text-primary fs-1"></i></a>  
+                    </div>
+                    <div class="input-group ms-2">
+                      <form action="/search" method="get" class="w-50">
+                        <span class="input-group-prepend d-none d-lg-block"  data-bs-toggle="dropdown" aria-expanded="false">
+                          <div class="input-group-text bg-gray border-0 rounded-pill w-25" style="min-height: 44px; min-width: 230px;">
+                            <i class="fa-solid fa-magnifying-glass fs-5 me-2 text-muted"></i>
+                            <input 
+                              type="text" 
+                              name="q" 
+                              class="border-0 bg-transparent w-5          
+                              0" 
+                              placeholder="Search Facebook"
+                              style="outline: none;"
+                            >
+                          </div>
+                        </span>
+                        <span class="input-group-prepend d-block d-sm-block  d-lg-none"  data-bs-toggle="dropdown" aria-expanded="false">
+                          <div class="input-group-text bg-gray border-0 rounded-pill w-25" style="min-height: 30px; min-width:45px;">
+                            <i class="fa-solid fa-magnifying-glass fs-5 me-2 text-muted"></i>
+                            <input 
+                              type="text" 
+                              name="q" 
+                              class="border-0 bg-transparent w-5          
+                              0 d-none" 
+                              placeholder="Search Facebook"
+                              style="outline: none;"
+                    
+                            >
+                          </div>
+                        </span>
+                        <ul class="dropdown-menu border-0">
+                            <li><a class="dropdown-item" href="#"> 
+                                <div class="alert   alert-dismissible fade show" role="alert">
+                                    <div class="alert-content d-flex align-items-center gap-3">
+                                        <img src="/images/fav-icon/client-review-img-3.png" style="width: 35px; height: 35px;" alt="">
+                                        <p class="m-0 fw-bold">Michael Carter</p>
+                                    </div>
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                  </div>
+                            </a></li>
+                            <li><a class="dropdown-item" href="#"> 
+                                <div class="alert   alert-dismissible fade show" role="alert">
+                                    <div class="alert-content d-flex align-items-center gap-3">
+                                        <img src="/images/fav-icon/client-review-img-6.png" style="width: 35px; height: 35px;" alt="">
+                                        <p class="m-0 fw-bold"> Ava Robinson</p>
+                                    </div>
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                  </div>
+                            </a></li>
+                            <li><a class="dropdown-item" href="#"> 
+                                <div class="alert   alert-dismissible fade show" role="alert">
+                                    <div class="alert-content d-flex align-items-center gap-3">
+                                        <img src="/images/fav-icon/client-review-img-7.png" style="width: 35px; height: 35px;" alt="">
+                                        <p class="m-0 fw-bold">Daniel Thompson</p>
+                                    </div>
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                  </div>
+                            </a></li>
+                          </ul>
+                        <button type="submit" class="d-none"></button>
+                      </form>
+                    </div>
+                  </div>   
+            <div class="icon-box col d-flex align-items-center justify-content-center gap-5 m-auto">
+                <div class="home">
+                <a href=""><i class="fa-solid fa-house text-center fs-4 text-muted"></i></a></div>
+                <div class="home">
+                    <a href=""> <i class="fa-solid fa-video fs-4 text-muted"></i></a></div>
+                    <div class="home">
+                        <a href=""> <i class="fa-solid fa-store fs-4 text-muted"></i></a></div>
+                        <div class="home">
+                            <button type="button" class="btn">
+                                <a href=""><i class="fa-solid fa-users fs-4 text-muted position-relative">
+                                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 0.6rem;">
+                                         1
+                                        <span class="visually-hidden"> </span>
+                                      </span>
+                                </i></a></div>
+                              </button>
+                            <div class="home">
+                                <a href=""> <i class="fa-solid fa-gamepad fs-4 text-muted"></i></a></div>
+            </div>
+            <div class="col  gap-4 d-flex align-items-center">
+              <div class="ms-auto d-flex align-items-center gap-2">
+              <!-- --main-menu-- -->
+              <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center border-0" 
+              style="height: 40px; width: 40px; cursor: pointer;" 
+              data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-ellipsis text-muted fs-4" type="button"></i>
+            </div> 
+                <ul class="dropdown-menu border-0 bg-white shadow" style="max-height: 500px; overflow-y: auto;">
+                  <h4 class="fw-bold ms-3">Menu</h4> 
+                  <li><a class="dropdown-item" href="#">
+                    <i class="fa-solid fa-magnifying-glass position-absolute z-1 text-muted  glass"></i>
+                    <input type="search" placeholder="Search menu" class="menu-input border-0 bg-gray rounded-pill position-relative w-100">
+                  </a></li>
+                  <li><p class="social ms-3 my-3">Social</p></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <img class="x1b0d499 xl1xv1r" alt aria-hidden="true" src="https://static.xx.fbcdn.net/rsrc.php/v4/yr/r/qfMB40PdgWb.png?_nc_eu…EIuOifjA8vRkYD0duJ4F1GRgPR24ngXXicMo-h4F7VG5eX-GEdh-JP2atXVkSqTW7osjmfGlOq" style="height: 36px; width: 36px;">
+                    <div class="content">
+                      <p class="social mb-0">Events</p>
+                      <p class="mb-0 para">Lorem ipsum dolor sit amet consectetur</p>
+                    </div>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <img class="x1b0d499 xl1xv1r" alt aria-hidden="true" src="https://static.xx.fbcdn.net/rsrc.php/v4/y6/r/i0pziEs5Wj6.png?_nc_eu…ZzhoQHAeAKtcOrdtSturG1w6t21K26sVLV8gvUIbCJmdZlX1axO03CuH4ze_YeS_JHawKJ4kY0" style="height: 36px; width: 36px;"> 
+                    <div class="content">
+                      <p class="social mb-0">Friends</p>
+                      <p class="mb-0 para">Lorem ipsum dolor sit amet consectetur</p>
+                    </div>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <img class="x1b0d499 xl1xv1r" alt aria-hidden="true" src="https://static.xx.fbcdn.net/rsrc.php/v4/yZ/r/MhkwI3R0SHP.png?_nc_eu…CioHCVuWbaALFbgMvRWKAAsVuAy9FYoHFWI9LJ8gsVkPyihcW1YExZbGHPdmFRBEwn2JMhtggi" style="height: 36px; width: 36px;"> 
+                    <div class="content">
+                      <p class="social mb-0">Groups</p>
+                      <p class="mb-0 para">Lorem ipsum dolor sit amet consectetur</p>
+                    </div>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <img class="x1b0d499 xl1xv1r" alt aria-hidden="true" src="https://static.xx.fbcdn.net/rsrc.php/v4/y4/r/-6zDH4i8Hrw.png?_nc_eu…xTWHTbQxyOTJWP-d4d8z9MlY_53h3zP23aK6yq8QsFDM8kbSXf5Otksrsorib6g8aFkzACvK8c" style="height: 36px; width: 36px;"> 
+                    <div class="content">
+                      <p class="social mb-0">News Feed</p>
+                      <p class="mb-0 para">Lorem ipsum dolor sit amet consectetur</p>
+                    </div>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <img class="x1b0d499 xl1xv1r" alt aria-hidden="true" src="https://static.xx.fbcdn.net/rsrc.php/v4/y2/r/7RdHDScIkAe.png?_nc_eu…BkAYwdTATTvlm9RjRwvUS-Wb1GNHC9RJgUuYNaofwK6ue-Z6X39H4LwfVDTJbKCjQGcAhsCzOm" style="height: 36px; width: 36px;">
+                    <div class="content">
+                      <p class="social mb-0">Pages</p>
+                      <p class="mb-0 para">Lorem ipsum dolor sit amet consectetur</p>
+                    </div>
+                  </a></li>
+                  <hr>
+                  <li><p class="social ms-3 my-3">Entertainment</p></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <img class="x1b0d499 xl1xv1r" alt aria-hidden="true" src="https://static.xx.fbcdn.net/rsrc.php/v4/yJ/r/fGWbDwbx9W4.png?_nc_eu…IbZV-YN6hKNoblHaYXmrY2huUdpheatnIy_BaYMs6gkXOzfBL2CUFJAzyyaa4_ssu6cS89QPJw" style="height: 36px; width: 36px;">
+                    <div class="content">
+                      <p class="social mb-0">Gaming Video</p>
+                      <p class="mb-0 para">Lorem ipsum dolor sit amet consectetur</p>
+                    </div>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <img class="x1b0d499 xl1xv1r" alt aria-hidden="true" src="https://static.xx.fbcdn.net/rsrc.php/v4/y3/r/JzYamtSussX.png?_nc_eu…wk-yQtdqeMadT0W0oOgIpp1PRbSg6AijZtTOh1DADlz15EUI1qYQFz551Xhel0quklhmrqmMxu" style="height: 36px; width: 36px;"> 
+                    <div class="content">
+                      <p class="social mb-0"> Play Games</p>
+                      <p class="mb-0 para">Lorem ipsum dolor sit amet consectetur</p>
+                    </div>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <img class="x1b0d499 xl1xv1r" alt aria-hidden="true" src="https://static.xx.fbcdn.net/rsrc.php/v4/yx/r/XNFKm5WC2yS.png?_nc_eu…uWi4XEadq4YfA03J4102ph8DTcnjXTagw8xCN1s8dsckjFua3sWuuEUpGWSyqsL0nUxPpJM7Re" style="height: 36px; width: 36px;"> 
+                    <div class="content">
+                      <p class="social mb-0">Video</p>
+                      <p class="mb-0 para">Lorem ipsum dolor sit amet consectetur</p>
+                    </div>
+                  </a></li>
+                  <hr>
+                  <li><p class="social ms-3 my-3">Create</p></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"> 
+                    <i class="fa-solid fa-pen-to-square text-muted fs-5"></i> </div>
+                    <p class="social mb-0">Posts</p>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"> 
+                    <i class="fa-solid fa-book-open text-muted fs-5"></i> </div>
+                    <p class="social mb-0">Story</p>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"> 
+                    <i class="fa-solid fa-film text-muted fs-5"></i> </div>
+                    <p class="social mb-0">Reel</p>
+                  </a></li>
+                  <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                    <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"> 
+                    <i class="fa-solid fa-users text-muted fs-5"></i> </div>
+                    <p class="social mb-0">Group</p>
+                  </a></li>
+                </ul>
+              <!-- --main-massenger-- -->
+              <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center" style="height: 40px; width: 40px;" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-brands fa-facebook-messenger text-muted fs-5" type="button"></i></div>
+              <ul class="dropdown-menu border-0 bg-white shadow" style="max-height: 500px; overflow-y: auto; width: 23rem;">
+                <div class="header d-flex align-items-center justify-content-between">
+                <li><h4 class="fw-bold ms-3">Chats</h4></li>
+                <div class="messenger-icon me-2 d-flex align-items-center gap-3">
+                  <i class="fa-solid fa-ellipsis text-muted" type="button"></i> 
+                  <i class="fa-solid fa-pen-to-square text-muted" type="button"></i>
+                </div>
+              </div> 
+                <li><a class="dropdown-item" href="#">
+                  <i class="fa-solid fa-magnifying-glass position-absolute z-1 text-muted  glass"></i>
+                  <input type="search" placeholder="Search Messenger" class="menu-input border-0 bg-gray rounded-pill position-relative w-100">
+                </a></li>
+                <li class="ms-2 d-flex align-items-center gap-1 my-3">
+                  <div class="ibox  first">
+                  <h6 class="mb-0" type="button">Inbox</h6></div>
+                  <div class="ibox">
+                  <h6 class="mb-0"  type="button">Communities</h6></div>
+                </li>
+                <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                   <img src="/images/fav-icon/client-review-img-4.png" style="width: 60px; height: 60px;" alt="">
+                  <div class="content">
+                    <p class="social mb-0">Emily Johnson</p>
+                    <div class="d-flex align-items-center justify-content-between gap-5">
+                    <p class="mb-0 para">Lorem ipsum dolor sit amet</p>
+                    <img src="/images/fav-icon/client-review-img-4.png" style="width: 23px; height: 23px;" alt="">
+                  </div>
+                  </div>
+                </a></li>
+                <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                  <img src="/images/fav-icon/client-review-img-3.png" style="width: 60px; height: 60px;" alt="">
+                 <div class="content">
+                   <p class="social mb-0">Aiden Smith</p>
+                   <div class="d-flex align-items-center justify-content-between gap-5">
+                   <p class="mb-0 para">Lorem ipsum dolor sit amet</p>
+                   <img src="/images/fav-icon/client-review-img-3.png" style="width: 23px; height: 23px;" alt="">
+                 </div>
+                 </div>
+               </a></li>
+               <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                <img src="/images/fav-icon/client-review-img-5.png" style="width: 60px; height: 60px;" alt="">
+               <div class="content">
+                 <p class="social mb-0">Olivia Wilson</p>
+                 <div class="d-flex align-items-center justify-content-between gap-5">
+                 <p class="mb-0 para">Lorem ipsum dolor sit amet</p>
+                 <img src="/images/fav-icon/client-review-img-5.png" style="width: 23px; height: 23px;" alt="">
+               </div>
+               </div>
+             </a></li>
+             <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+              <img src="/images/fav-icon/client-review-img-7.png" style="width: 60px; height: 60px;" alt="">
+             <div class="content">
+               <p class="social mb-0">Ava Harriss</p>
+               <div class="d-flex align-items-center justify-content-between gap-5">
+               <p class="mb-0 para">Lorem ipsum dolor sit amet</p>
+               <img src="/images/fav-icon/client-review-img-7.png" style="width: 23px; height: 23px;" alt="">
+             </div>
+             </div>
+           </a></li>
+              </ul>
+              <!-- --main-notification-- -->
+              <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center" style="height: 40px; width: 40px;" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-bell text-muted fs-5 position-relative" type="button">
+                  <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="top: -4px !important; font-size: 0.6rem;">
+                    3
+                    <span class="visually-hidden">unread messages</span>
+                  </span>
+              </i></div>
+              
+              <ul class="dropdown-menu border-0 bg-white shadow" style="max-height: 500px; overflow-y: auto; width: 23rem;">
+                <div class="header d-flex align-items-center justify-content-between">
+                <li><h4 class="fw-bold ms-3">Notifications</h4></li>
+                <div class="messenger-icon me-2 d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-ellipsis text-muted" type="button"></i> 
+                </div>
+              </div> 
+                <li class="ms-2 d-flex align-items-center gap-1 my-3">
+                  <div class="ibox first">
+                  <h6 class="mb-0" type="button">All</h6></div>
+                  <div class="ibox second">
+                  <h6 class="mb-0"  type="button">Unread</h6></div>
+                </li> 
+               <div class="d-flex align-items-center justify-content-between"> 
+                <h6 class="fw-bold ms-3">Earlier</h6>
+                <a href="" class="text-decoration-none me-3 mb-1">See all</a>
+              </div>
+                <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                  <div class="position-relative">
+                   <img src="/images/fav-icon/review-img-1.png" style="width: 60px; height: 60px;" alt=""></div>
+                   <i class="fa-solid fa-thumbs-up position-absolute fs-4 text-primary" style= "left: 59px; top: 187px;"></i>
+                  <div class="content">
+                    <p class="social mb-0">Emily Johnson</p>
+                    <div class="d-flex align-items-center justify-content-between gap-3">
+                    <p class="mb-0 para">Liked your post</p>
+                  </div>
+                  </div>
+                </a></li>
+                <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                  <img src="/images/fav-icon/review-img-2.png" style="width: 60px; height: 60px;" alt="">
+                  <i class="fa-solid fa-thumbs-up position-absolute fs-4 text-primary" style= "left: 59px; top: 187px;"></i>
+                 <div class="content">
+                   <p class="social mb-0">Aiden Smith</p>
+                   <div class="d-flex align-items-center justify-content-between gap-3">
+                   <p class="mb-0 para">Lorem ipsum dolor sit amet</p>
+                 </div>
+                 </div>
+               </a></li>
+               <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                <img src="/images/fav-icon/review-img-3.png" style="width: 60px; height: 60px;" alt="">
+               <div class="content">
+                 <p class="social mb-0">Olivia Wilson</p>
+                 <div class="d-flex align-items-center justify-content-between gap-3">
+                 <p class="mb-0 para">Lorem ipsum dolor sit amet</p>
+               </div>
+               </div>
+             </a></li>
+             <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+              <img src="/images/fav-icon/review-img-4.png" style="width: 60px; height: 60px;" alt="">
+             <div class="content">
+               <p class="social mb-0">Ava Harriss</p>
+               <div class="d-flex align-items-center justify-content-between gap-3">
+               <p class="mb-0 para">Lorem ipsum dolor sit amet</p>
+
+             </div>
+             </div>
+           </a></li>
+              </ul>
+              <!-- --main-avater user-- -->
+               <div class="position-relative"  data-bs-toggle="dropdown" aria-expanded="false">
+               <img src="images/fav-icon/client-review-img-7.png" style="width: 50px; height: 50px;" alt="" type="button"></div>
+               <div class="position-absolute" style="right: 14px; top: 45px;" data-bs-toggle="dropdown" aria-expanded="false">
+               <i class="fa-solid fa-angle-down text-muted fs-6" type="button"></i></div>
+               <ul class="dropdown-menu border-0 bg-white shadow" style="max-height: 500px; overflow-y: auto; width: 23rem;">
+                <li><a class="dropdown-item d-flex align-items-center gap-4 mb-2" href="#"> 
+                   <img src="/images/fav-icon/client-review-img-7.png" style="width: 40px; height: 40px;" alt=""> 
+                  <div class="content">
+                    <p class="social mb-0">Ava Harris</p>
+                  </div>
+                </a></li>
+                <hr>
+                <li class="user-list d-flex align-items-center justify-content-between"> 
+                  <div class="d-flex align-items-center gap-2">
+                  <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center ms-2 my-2" style="height: 40px; width: 40px;">
+                    <i class="fa-solid fa-gear text-muted fs-5"></i>
+                  </div>
+                  <p class="mb-0 fw-bold">Settings & privicy</p>
+                </div>
+                <i class="fa-solid fa-angle-right text-muted me-2 fs-5"></i>
+                 </li>
+                 <li class="user-list d-flex align-items-center justify-content-between"> 
+                  <div class="d-flex align-items-center gap-2">
+                  <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center ms-2 my-2" style="height: 40px; width: 40px;">
+                    <i class="fa-solid fa-circle-question text-muted fs-5"></i>
+                  </div>
+                  <p class="mb-0 fw-bold">Help & Support</p>
+                </div>
+                <i class="fa-solid fa-angle-right text-muted me-2 fs-5"></i>
+                 </li>
+                 <li class="user-list d-flex align-items-center justify-content-between"> 
+                  <div class="d-flex align-items-center gap-2">
+                  <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center ms-2 my-2" style="height: 40px; width: 40px;">
+                    <i class="fa-solid fa-moon text-muted fs-5"></i>
+                  </div>
+                  <p class="mb-0 fw-bold">Display & privicy</p>
+                </div>
+                <i class="fa-solid fa-angle-right text-muted me-2 fs-5"></i>
+                 </li>
+                 <li class="user-list"> 
+                  <div class="d-flex align-items-center gap-2">
+                  <div class="bg-gray rounded-circle d-flex align-items-center justify-content-center ms-2 my-2" style="height: 40px; width: 40px;">
+                    <i class="fa-solid fa-right-from-bracket fs-5 text-muted"></i>
+                  </div>
+                  <p class="mb-0 fw-bold">Log out</p>
+                </div>
+                 </li>
+              </ul>
+              </div>
+            </div>   
+        </div>
+    </div>
+    </section>
+
+    <!-- ----- facebook upper end ------->
+
+    <!-- ----- facebook main start ------->
+
+    <section class="main container-fluid">
+      <div class="row mt-5">
+        <!-- Sidebar -->
+        <div class="col-lg-3 d-none d-lg-block">
+          <aside class="sidebar vh-100">
+            <ul class="list-unstyled">
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <img src="/images/fav-icon/client-review-img-7.png" class="rounded-circle me-3" style="width: 40px; height: 40px;" alt="Profile picture of Ava Harris">
+                  <span class="sidebar-text">Ava Harris</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <i class="fa-solid fa-user-group me-3"></i>
+                  <span class="sidebar-text">Friends</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <i class="fa-solid fa-clock-rotate-left me-3"></i>
+                  <span class="sidebar-text">Memories</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <i class="fa-solid fa-bookmark me-3"></i>
+                  <span class="sidebar-text">Saved</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <i class="fa-solid fa-video me-3"></i>
+                  <span class="sidebar-text">Video</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <i class="fa-solid fa-store me-3"></i>
+                  <span class="sidebar-text">Marketplace</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <i class="fa-solid fa-users me-3"></i>
+                  <span class="sidebar-text">Group</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <i class="fa-solid fa-bullhorn me-3"></i>
+                  <span class="sidebar-text">Adds Manager</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <a href="#" class="sidebar-link d-flex align-items-center">
+                  <i class="fa-solid fa-hand-holding-dollar me-3"></i>
+                  <span class="sidebar-text">Fundraisers</span>
+                </a>
+              </li>
+              <li class="sidebar-item">
+                <div class="accordion accordion-flush" id="accordionFlushExample">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                        <span class="sidebar-text">See more</span>
+                      </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                      <div class="accordion-body">
+                        <ul class="list-unstyled">
+                          <li class="sidebar-item">
+                            <a href="#" class="sidebar-link d-flex align-items-center">
+                              <i class="fa-solid fa-cake-candles me-3"></i>
+                              <span class="sidebar-text">Birthdays</span>
+                            </a>
+                          </li>
+                          <li class="sidebar-item">
+                            <a href="#" class="sidebar-link d-flex align-items-center">
+                              <i class="fa-solid fa-gamepad me-3"></i>
+                              <span class="sidebar-text">Gaming Video</span>
+                            </a>
+                          </li>
+                          <li class="sidebar-item">
+                            <a href="#" class="sidebar-link d-flex align-items-center">
+                              <i class="fa-brands fa-facebook-messenger me-3"></i>
+                              <span class="sidebar-text">Messenger</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+        <!-- Sidebar End -->
+      
+        <!-- Main Bar -->
+        <div class="col-lg-6 for-margin">
+          <!-- Post Creation Box -->
+          <div class="post-creation-box bg-white p-3 rounded-3 shadow-sm mb-3">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img src="/images/fav-icon/client-review-img-7.png" alt="User profile" class="profile-pic rounded-circle border" width="45" height="45">
+              <input type="text" placeholder="What's on your mind?" class="w-100 post-input rounded-pill border-0 bg-light py-2 px-3" aria-label="Create a post">
+            </div>
+            <div class="d-flex justify-content-between border-top pt-2">
+              <button type="button" class="btn btn-light-hover flex-grow-1 d-flex align-items-center justify-content-center gap-2 py-2">
+                <i class="fa-solid fa-video text-danger"></i>
+                <span class="text-muted fw-medium small">Live video</span>
+              </button>
+              <button type="button" class="btn btn-light-hover flex-grow-1 d-flex align-items-center justify-content-center gap-2 py-2">
+                <i class="fa-solid fa-photo-film text-success"></i>
+                <span class="text-muted fw-medium small">Photo/video</span>
+              </button>
+              <button type="button" class="btn btn-light-hover flex-grow-1 d-flex align-items-center justify-content-center gap-2 py-2">
+                <i class="fa-solid fa-face-laugh text-warning"></i>
+                <span class="text-muted fw-medium small">Feeling/activity</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Stories Section -->
+          <div class="stories-container bg-white p-3 rounded-3 shadow-sm mb-3">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <h6 class="mb-0 fw-bold">Stories</h6>
+              <a href="#" class="text-decoration-none text-primary small">See All</a>
+            </div>
+            <div class="stories-wrapper d-flex gap-3 overflow-auto pb-2">
+              <!-- Create Story Card -->
+              <div class="story-card create-story position-relative rounded-3 flex-shrink-0">
+                <img src="/images/fav-icon/square.png" class="rounded-3 w-100 h-100 object-fit-cover" alt="Your story background">
+                <div class="position-absolute bottom-0 w-100 text-center p-2 bg-white">
+                  <div class="bg-primary rounded-circle p-1 mx-auto mb-1 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff" viewBox="0 0 16 16" type="button">
+                      <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+                    </svg>
+                  </div>
+                  <p class="mb-0 small fw-bold">Create Story</p>
+                </div>
+              </div>
+              <!-- Friend Stories -->
+              <div class="story-card position-relative rounded-3 flex-shrink-0">
+                <img src="/images/fav-icon/story-1.jpg" class="rounded-3 w-100 h-100 object-fit-cover" alt="Friend's story">
+                <div class="position-absolute top-0 start-0 p-1">
+                  <div class="border border-3 border-primary rounded-circle">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle" width="32" height="32" alt="Friend profile">
+                  </div>
+                </div>
+                <div class="position-absolute bottom-0 w-100 p-2 text-white">
+                  <p class="mb-0 small text-truncate">Sarah Johnson</p>
+                </div>
+              </div>
+              <div class="story-card position-relative rounded-3 flex-shrink-0">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-3 w-100 h-100 object-fit-cover" alt="Friend's story">
+                <div class="position-absolute top-0 start-0 p-1">
+                  <div class="border border-3 border-primary rounded-circle">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" class="rounded-circle" width="32" height="32" alt="Friend profile">
+                  </div>
+                </div>
+                <div class="position-absolute bottom-0 w-100 p-2 text-white">
+                  <p class="mb-0 small text-truncate">Mike Peterson</p>
+                </div>
+              </div>
+              <div class="story-card position-relative rounded-3 flex-shrink-0">
+                <img src="/images/fav-icon/story-3.jpg" class="rounded-3 w-100 h-100 object-fit-cover" alt="Friend's story">
+                <div class="position-absolute top-0 start-0 p-1">
+                  <div class="border border-3 border-primary rounded-circle">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" class="rounded-circle" width="32" height="32" alt="Friend profile">
+                  </div>
+                </div>
+                <div class="position-absolute bottom-0 w-100 p-2 text-white">
+                  <p class="mb-0 small text-truncate">Emma Wilson</p>
+                </div>
+              </div>
+              <div class="story-card position-relative rounded-3 flex-shrink-0">
+                <img src="/images/fav-icon/pexels-wendywei-1656684.jpg" class="rounded-3 w-100 h-100 object-fit-cover" alt="Friend's story">
+                <div class="position-absolute top-0 start-0 p-1">
+                  <div class="border border-3 border-primary rounded-circle">
+                    <img src="https://randomuser.me/api/portraits/men/75.jpg" class="rounded-circle" width="32" height="32" alt="Friend profile">
+                  </div>
+                </div>
+                <div class="position-absolute bottom-0 w-100 p-2 text-white">
+                  <p class="mb-0 small text-truncate">David Kim</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Post Section -->
+          <div class="post bg-white p-3 rounded-3 shadow-sm mb-3">
+            <div class="post-upper d-flex align-items-center justify-content-between">
+              <div class="post-img d-flex align-items-center gap-3">
+                <img src="/images/fav-icon/images.jpeg" width="50px" class="border rounded-circle" alt="">
+                <div class="user-dis d-flex flex-column">
+                  <div class="offical d-flex align-items-center gap-1">
+                    <a href="#" class="m-0 text-decoration-none text-black fw-bolder">Baber Azam</a>
+                    <div class="tick bg-primary rounded-circle d-flex align-items-center justify-content-center" style="width: 17px; height: 17px;">
+                      <i class="fa-solid fa-check tick-icon text-white"></i>
+                    </div>
+                  </div>
+                  <p class="text-muted mb-0 activation">2h <i class="fa-solid fa-globe"></i></p>
+                </div>
+              </div>
+              <div class="post-icons d-flex align-items-center gap-3">
+                <i class="fa-solid fa-ellipsis text-muted fs-4" type="button"></i>
+                <i class="fa-solid fa-xmark text-muted fs-3" type="button"></i>
+              </div>
+            </div>
+            <div class="post-discripton">
+              <p class="my-2"> Fills your soul.🌲☀️ </p>
+            </div>
+            <div class="post-img">
+              <img src="/images/fav-icon/desktop-wallpaper-babar-azam.jpg" class="img-fluid" alt="">
+            </div>
+            <div class="likes-comment-section my-2">
+              <div class="likes-icon d-flex align-items-center gap-1">
+                <div class="thumb bg-primary rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-regular fa-thumbs-up text-white fs-6"></i>
+                </div>
+                <div class="thumb bg-danger rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-solid fa-heart text-white fs-6"></i>
+                </div>
+                <p class="mb-0 text-muted fw-bold">22.5k</p>
+              </div>
+            </div>
+            <hr>
+            <div class="likes-comment-count my-2 d-flex align-items-center justify-content-evenly">
+              <button class="likes-comment-btn like-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fa-regular fa-thumbs-up text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Like</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="far fa-comment text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Comment</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn shere">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fas fa-share text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Shere</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="post bg-white p-3 rounded-3 shadow-sm mb-3">
+            <div class="post-upper d-flex align-items-center justify-content-between">
+              <div class="post-img d-flex align-items-center gap-3">
+                <img src="/images/fav-icon/client-review-img-2.png" width="50px" class="border rounded-circle" alt="">
+                <div class="user-dis d-flex flex-column">
+                  <a href="#" class="m-0 text-decoration-none text-black fw-bolder">Ethan Parker</a>
+                  <p class="text-muted mb-0 activation">2h <i class="fa-solid fa-globe"></i></p>
+                </div>
+              </div>
+              <div class="post-icons d-flex align-items-center gap-3">
+                <i class="fa-solid fa-ellipsis text-muted fs-4" type="button"></i>
+                <i class="fa-solid fa-xmark text-muted fs-3" type="button"></i>
+              </div>
+            </div>
+            <div class="post-discripton">
+              <p class="my-2">The sound of the wind, the whisper of the trees, and the peace that fills your soul.
+                Grateful for these quiet moments where everything feels just right. 🌲☀️
+                #NatureLover #PeacefulVibes #WanderInTheWild" 🍃🌼</p>
+            </div>
+            <div class="post-img">
+              <img src="/images/fav-icon/story-2.jpg" class="img-fluid" alt="">
+            </div>
+            <div class="likes-comment-section my-2">
+              <div class="likes-icon d-flex align-items-center gap-1">
+                <div class="thumb bg-primary rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-regular fa-thumbs-up text-white fs-6"></i>
+                </div>
+                <div class="thumb bg-danger rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-solid fa-heart text-white fs-6"></i>
+                </div>
+                <p class="mb-0 text-muted fw-bold">22</p>
+              </div>
+            </div>
+            <hr>
+            <div class="likes-comment-count my-2 d-flex align-items-center justify-content-evenly">
+              <button class="likes-comment-btn like-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fa-regular fa-thumbs-up text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Like</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="far fa-comment text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Comment</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn shere">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fas fa-share text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Shere</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="post bg-white p-3 rounded-3 shadow-sm mb-3">
+            <div class="post-upper d-flex align-items-center justify-content-between">
+              <div class="post-img d-flex align-items-center gap-3">
+                <img src="/images/fav-icon//client-review-img-6.png" width="50px" class="border rounded-circle" alt="">
+                <div class="user-dis d-flex flex-column">
+                  <a href="#" class="m-0 text-decoration-none text-black fw-bolder">Mia Collins</a>
+                  <p class="text-muted mb-0 activation">5h <i class="fa-solid fa-globe"></i></p>
+                </div>
+              </div>
+              <div class="post-icons d-flex align-items-center gap-3">
+                <i class="fa-solid fa-ellipsis text-muted fs-4" type="button"></i>
+                <i class="fa-solid fa-xmark text-muted fs-3" type="button"></i>
+              </div>
+            </div>
+            <div class="post-discripton">
+              <p class="my-2">Grateful for the little things, the big things, and everything in between.
+                Here’s to good vibes, strong coffee, and even stronger friendships 💛 #LifeLately #GratefulHeart #StayPositive" 🌿
+                
+                 🍃🌼</p>
+            </div>
+            <div class="post-img">
+              <img src="/images/fav-icon/post-img-2.jpg" class="img-fluid" alt="">
+            </div>
+            <div class="likes-comment-section my-2">
+              <div class="likes-icon d-flex align-items-center gap-1">
+                <div class="thumb bg-primary rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-regular fa-thumbs-up text-white fs-6"></i>
+                </div>
+                <div class="thumb bg-danger rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-solid fa-heart text-white fs-6"></i>
+                </div>
+                <p class="mb-0 text-muted fw-bold">22</p>
+              </div>
+            </div>
+            <hr>
+            <div class="likes-comment-count my-2 d-flex align-items-center justify-content-evenly">
+              <button class="likes-comment-btn like-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fa-regular fa-thumbs-up text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Like</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="far fa-comment text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Comment</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn shere">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fas fa-share text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Shere</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="post bg-white p-3 rounded-3 shadow-sm mb-3">
+            <div class="post-upper d-flex align-items-center justify-content-between">
+              <div class="post-img d-flex align-items-center gap-3">
+                <img src="/images/fav-icon//client-review-img-4.png" width="50px" class="border rounded-circle" alt="">
+                <div class="user-dis d-flex flex-column">
+                  <a href="#" class="m-0 text-decoration-none text-black fw-bolder">Mia Collins</a>
+                  <p class="text-muted mb-0 activation">5h <i class="fa-solid fa-globe"></i></p>
+                </div>
+              </div>
+              <div class="post-icons d-flex align-items-center gap-3">
+                <i class="fa-solid fa-ellipsis text-muted fs-4" type="button"></i>
+                <i class="fa-solid fa-xmark text-muted fs-3" type="button"></i>
+              </div>
+            </div>
+            <div class="post-discripton">
+              <p class="my-2">Grateful for the little things, the big things, and everything in between.
+                Here’s to good vibes, strong coffee, and even stronger friendships 💛 #LifeLately #GratefulHeart #StayPositive" 🌿
+                
+                 🍃🌼</p>
+            </div>
+            <div class="post-img">
+              <img src="/images/fav-icon/story-1.jpg" class="img-fluid" alt="">
+            </div>
+            <div class="likes-comment-section my-2">
+              <div class="likes-icon d-flex align-items-center gap-1">
+                <div class="thumb bg-primary rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-regular fa-thumbs-up text-white fs-6"></i>
+                </div>
+                <div class="thumb bg-danger rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-solid fa-heart text-white fs-6"></i>
+                </div>
+                <p class="mb-0 text-muted fw-bold">22</p>
+              </div>
+            </div>
+            <hr>
+            <div class="likes-comment-count my-2 d-flex align-items-center justify-content-evenly">
+              <button class="likes-comment-btn like-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fa-regular fa-thumbs-up text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Like</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="far fa-comment text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Comment</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn shere">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fas fa-share text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Shere</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="post bg-white p-3 rounded-3 shadow-sm mb-3">
+            <div class="post-upper d-flex align-items-center justify-content-between">
+              <div class="post-img d-flex align-items-center gap-3">
+                <img src="/images/fav-icon//client-review-img-5.png" width="50px" class="border rounded-circle" alt="">
+                <div class="user-dis d-flex flex-column">
+                  <a href="#" class="m-0 text-decoration-none text-black fw-bolder">Mia Collins</a>
+                  <p class="text-muted mb-0 activation">5h <i class="fa-solid fa-globe"></i></p>
+                </div>
+              </div>
+              <div class="post-icons d-flex align-items-center gap-3">
+                <i class="fa-solid fa-ellipsis text-muted fs-4" type="button"></i>
+                <i class="fa-solid fa-xmark text-muted fs-3" type="button"></i>
+              </div>
+            </div>
+            <div class="post-discripton">
+              <p class="my-2">
+                Grateful for the little things, the big things, and everything in between.
+                Here’s to good vibes, strong coffee, and even stronger friendships 💛 
+                #LifeLately #GratefulHeart #StayPositive 🌿🍃🌼
+              </p>
+            </div>
+            <div class="post-img mt-2">
+              <div class_="ratio ratio-16x9">
+                <iframe src="https://www.youtube.com/embed/aqz-KE-bpKQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
+            </div>
+            <div class="likes-comment-section my-2">
+              <div class="likes-icon d-flex align-items-center gap-1">
+                <div class="thumb bg-primary rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-regular fa-thumbs-up text-white fs-6"></i>
+                </div>
+                <div class="thumb bg-danger rounded-circle d-flex align-items-center justify-content-center" style="height: 30px; width: 30px;">
+                  <i class="fa-solid fa-heart text-white fs-6"></i>
+                </div>
+                <p class="mb-0 text-muted fw-bold">22</p>
+              </div>
+            </div>
+            <hr>
+            <div class="likes-comment-count my-2 d-flex align-items-center justify-content-evenly">
+              <button class="likes-comment-btn like-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fa-regular fa-thumbs-up text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Like</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="far fa-comment text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Comment</p>
+                </div>
+              </button>
+              <button class="likes-comment-btn shere">
+                <div class="first-count d-flex align-items-center justify-content-center gap-2">
+                  <i class="fas fa-share text-muted fs-5"></i>
+                  <p class="mb-0 text-muted">Shere</p>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Main Bar End -->
+      
+        <!-- Chat Bar -->
+        <div class="col-lg-3">
+          
+        </div>
+        <!-- Chat Bar End -->
+      
+      </div>
+      
+    </section>
+
+     <!-- ----- facebook main end ------->
+
+
+
+    <!-- _________________________________________JAVA-SCRIP______________________________________________ -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="/Java-script/app.js"></script>
+    <script src="/Java-script/script.js"></script>
+  </body>
+</html>

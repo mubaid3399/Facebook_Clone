@@ -1,0 +1,426 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto';
+}
+
+/* --------- log page ------- */
+
+
+.main-section {
+    background-color: #F2F4F7;
+    padding: 150px;
+}
+.primary-para{
+    font-size: 1.3rem;
+    padding-right: 200px;
+    line-height: 24px;
+    font-weight: 500 !important;
+    color: #1B1617;
+}
+.account-create{
+    font-size: 1.1rem;
+    font-weight: 600;
+    background-color: #42B72A !important;
+    border: 1px solid #42B72A !important;
+}
+.log-in{
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.foget a{
+    font-size: 0.9rem;
+    color: #0866FF;
+}
+.foget a:hover{
+    text-decoration: underline !important;
+}
+.footer-first-list li a{
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: #8A8D91;
+    margin: 0px;
+}
+.plus{
+    font-size: 1.3rem;
+    color: #565D6C;
+    font-weight: 600;
+    border: 1px solid #CCD0D5;
+    padding: 1px 13px;
+}
+hr{
+    margin: 0px;
+}
+.fotter-section{
+    margin-top: 100px;
+    background-color: #FFFFFF;
+}
+.copy-right{
+    font-size: 0.8rem;
+    color: #8A8D91;
+}
+
+
+/* --------- log page ------- */
+
+
+/* --------- sign up page ------- */
+
+.name-section input{
+    border:  1px solid #CCD0D5;
+    padding: 6px 7px;
+    border-radius: 5px;
+}
+.popover {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);  
+    border: none !important;
+    border-radius: 0px !important;
+  
+}
+.popover-body {
+    line-height: 1.3;  
+    font-size: 0.9rem;  
+    font-weight: 400;
+}
+.date-of-birth{
+    font-size: 0.9rem;
+}
+.age-section select {
+    border: 1px solid #CCD0D5 !important;
+    outline: none;  
+    background-color: transparent;  
+    color: #1C1E21;
+    border-radius: 5px;
+    padding: 5px 40px;
+    cursor: pointer;
+}
+.radio{
+    /* border: 1px solid #1C1E21; */
+}
+.form-check-input{
+    cursor: pointer !important;
+}
+.radio-{
+    cursor: pointer;
+} 
+label{
+    cursor: pointer;
+}
+.email-password{
+    padding:  8px 7px;
+    border: 1px solid #CCD0D5;
+    border-radius: 5px;
+}
+.policy{
+    font-size: 0.7rem;
+    line-height: 14.1px;
+}
+.policy a{
+    text-decoration: none;
+}
+.policy a:hover{
+    text-decoration: underline;
+}
+/* --------- sign up page ------- */
+
+
+
+ /* ---------------------------------------main page----------------------------------------  */
+
+/* ---------- upper --------- */
+.home{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .2s ease-in;
+    padding: 7px 50px;
+}
+.home:hover{
+    background-color: #F0F2F5;
+    cursor: pointer;
+    border-radius: 10px;
+}
+ 
+ .icon-box{
+    gap: 0px !important;
+ }
+.person-name{
+    font-size: 0.8rem !important;
+}
+.alert {
+    margin-bottom: 0px !important;
+}
+.bg-gray{
+    background-color: #f0f2f5;
+}
+.menu-input{
+    outline: none !important;
+    padding: 5px 35px;
+}
+.glass{
+    position: absolute !important;
+    margin-top: 8.5px;
+    margin-left: 10px;
+}
+.social{
+    font-size: 1rem;
+    font-weight: 550;
+}
+.dropdown-item:active{
+    background-color: transparent !important;
+}
+.para{
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+.ibox{
+    transition: all .2s ease-in;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+}
+.ibox:hover,
+.ibox:active
+{
+    background-color: #f0f2f5;
+    color: #0866FF;
+}
+.first{
+    color: #0866FF;
+    background-color: #f0f2f5;
+}
+.user-list:hover{
+    background-color: #f0f2f5;
+    cursor: pointer;
+}
+/* ---------- upper --------- */
+
+/* ---------- main --------- */
+.for-margin{
+    margin-top: 50px !important;
+}
+ 
+.for-font{
+    font-size: 0.9rem;
+}
+.side-bar-list:hover{
+    background-color: #F0F2F5;
+    cursor: pointer;
+}
+
+.sidebar {
+  padding: 1rem;
+  position: fixed;
+  top: 56px; /* Adjust based on your navbar height */
+  left: 0;
+  bottom: 0;
+  width: 300px; /* Adjust width as needed */
+  overflow-y: auto;
+}
+
+.sidebar-item {
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  color: #333;
+  text-decoration: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.sidebar-link:hover {
+  background-color: #e9ebee;
+}
+
+.sidebar-link i {
+  font-size: 1.25rem;
+  color: #606770;
+}
+
+.sidebar-text {
+  font-weight: 500;
+}
+
+.accordion-button {
+  padding: 0.75rem 1rem;
+  background-color: transparent !important;
+  border: none;
+  box-shadow: none;
+}
+
+.accordion-body {
+  padding: 0;
+}
+
+.upper-btn{
+    
+    padding: 10px 9px;
+    border-radius: 10px;
+    font-weight: 300 !important;
+}
+.upper-btn:hover{
+    
+    background-color: #F0F2F5;
+    cursor: pointer;
+   
+}
+.story-carousel {
+    max-width: 400px; /* Match Facebook story size */
+    margin: 0 auto;
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  .carousel-indicators {
+    top: 10px;
+    bottom: auto;
+  }
+  .carousel-indicators button {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin: 0 3px;
+  }
+  .for-margin {
+    margin: 0 auto;
+    max-width: 680px;
+  }
+  
+  .post-creation-box {
+    margin-bottom: 16px !important;
+  }
+  
+  .profile-pic {
+    object-fit: cover;
+  }
+  
+  .btn-light-hover:hover {
+    background-color: #f2f2f2;
+    border-radius: 8px;
+  }
+  
+  .bg-light {
+    background-color: #f0f2f5 !important;
+  }
+  
+  .stories-container {
+    margin-bottom: 16px !important;
+  }
+  
+  .story-card {
+    width: 110px;
+    height: 180px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  .story-card:hover {
+    transform: scale(1.02);
+  }
+  
+  .create-story::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 30%;
+    background: linear-gradient(transparent, rgba(0,0,0,0.1));
+    border-radius: 12px;
+  }
+  
+  .stories-wrapper::-webkit-scrollbar {
+    height: 4px;
+  }
+  
+  .stories-wrapper::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 4px;
+  }
+  
+  .object-fit-cover {
+    object-fit: cover;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .story-card {
+      width: 100px;
+      height: 160px;
+    }
+    
+    .for-margin {
+      padding: 0 10px;
+    }
+  }
+  .post-input{
+       outline: none; 
+  }
+  .action-btn{
+    display: flex;
+  }
+  .likes-comment-btn{
+    outline: none;
+    border: none;
+    padding: 9px 40px;
+    background: transparent;
+    transition: all .1s ease-in ;
+  }
+  .likes-comment-btn:hover{
+    background-color: #edf1f5;
+    border-radius: 10px;
+body {
+  background-color: #f0f2f5;
+}
+
+.post-creation-box .btn-light-hover:hover {
+  background-color: #e9ebee;
+}
+
+.post {
+  border: 1px solid #dddfe2;
+}
+
+.post-input {
+  transition: background-color 0.2s ease-in-out;
+}
+
+.post-input:focus {
+  background-color: #e9ebee;
+}
+
+.shere {
+  display: flex;
+}
+
+@media (max-width: 767px) {
+  .icon-box {
+    display: none !important;
+  }
+
+  .shere {
+    display: none;
+  }
+
+  .for-margin {
+    margin-top: 20px !important;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .post-creation-box .btn-light-hover span {
+    display: none;
+  }
+
+  .post-creation-box .btn-light-hover i {
+    font-size: 1.5rem;
+  }
+}
+
+
